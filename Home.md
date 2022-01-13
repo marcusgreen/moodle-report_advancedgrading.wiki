@@ -18,7 +18,7 @@ Javascript sorting of all columns
 ### Student identifiers 
 The identifiers in the right hand side columns are configurable through the site wide settings at 
 
-`admin/settings.php?section=reportadvancedgrading. `
+`/admin/settings.php?section=reportadvancedgrading. `
 
 The default is username, but it can also include
 
