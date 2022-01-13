@@ -30,4 +30,5 @@ The default is username, but it can also include
 
 ## Limitations
 It is not designed to deal with assignments with multiple submissions
+It does not display scales as text. So if a Fail,Refer,Pass scale was used it would display scores as 1, 2 and 3
 
