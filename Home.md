@@ -14,7 +14,7 @@ It displays an html table in the browser with a button for Excel format download
 It includes overall feedback in the summary section.
 Javascript sorting of all columns
 
-Student identifiers 
+### Student identifiers 
 The identifiers in the right hand side columns are configurable through the site wide settings at 
 admin/settings.php?section=reportadvancedgrading. 
 The default is username, but it can also include
