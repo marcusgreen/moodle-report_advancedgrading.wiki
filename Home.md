@@ -1,6 +1,7 @@
 # Moodle advanced grading report
 
 Covers similar ground to 
+
 https://github.com/pauln/moodle-report_componentgrades
 
 The main reason for development was that the component report was hard to maintain because
@@ -16,7 +17,9 @@ Javascript sorting of all columns
 
 ### Student identifiers 
 The identifiers in the right hand side columns are configurable through the site wide settings at 
-admin/settings.php?section=reportadvancedgrading. 
+
+`admin/settings.php?section=reportadvancedgrading. `
+
 The default is username, but it can also include
 
 *  First name
