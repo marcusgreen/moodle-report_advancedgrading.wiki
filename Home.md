@@ -29,6 +29,7 @@ The default is username, but it can also include
 *  Groups
 
 ![Advanced Grading settings page](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advanced_grading_settings.png)
+
 ### Supporting other grading methods
 I will probably add support for my BTEC grading method at some point. 
 
