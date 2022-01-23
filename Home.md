@@ -28,7 +28,13 @@ The default is username, but it can also include
 *  Email address
 *  Groups
 
+### Supporting other grading methods
+I will probably add support for my BTEC grading method at some point. 
+
+https://moodle.org/plugins/gradingform_btec
+
+To use this as an example, it will require a new class file in the classes folder called btec.php which is mainly the databases query logic, a new mustache template file for displaying the table called btec.mustache in the templates folder and a new method file that processes the request in the root of the plugin called btec.php The lib.php file will also need to be modified to ensure the report link is displayed in the drop down menu.
+ 
 ## Limitations
 It is not designed to deal with assignments with multiple submissions
-It does not display scales as text. So if a Fail,Refer,Pass scale was used it would display scores as 1, 2 and 3
 
