@@ -9,7 +9,7 @@ of its architecture. This report is designed to be easier to maintain and extend
 to extend it to cope with different advanced grading methods.
 
 ## Differences 
-It displays an html table in the browser with a button for Excel format download
+It displays an html table in the browser with buttonss for Excel or CSV format download
 
 ## Features
 It includes overall feedback in the summary section.
