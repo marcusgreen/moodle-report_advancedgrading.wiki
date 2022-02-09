@@ -14,7 +14,7 @@ grading method in the assignment.
 
 The main reason for development was that the component report was hard to maintain because
 of its architecture. This report is designed to be easier to maintain and extend. It should be relatively easy
-to extend it to cope with different advanced grading methods. The excel and CSV export is directly from the html
+to extend it to cope with different advanced grading methods. The Excel and CSV export is directly from the html
 table so no knowledge of the phpoffice API is required for development. It includes phpunit and behat tests.
 
 
