@@ -30,7 +30,7 @@ The default is username, but it can also include
 
 ![Advanced Grading settings page](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advanced_grading_settings.png)
 
-![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advancecd_grading_rubric_report.png)
+![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advanced_grading_guide_report.png)
  
 ## Limitations
 It is not designed to deal with assignments with multiple submissions
