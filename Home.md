@@ -7,8 +7,7 @@ https://github.com/pauln/moodle-report_componentgrades
 ![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advanced_grading_guide_report.png)
 
 
-![Link in the context menu](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/dvancedgrading_report_menu.png)
-
+![Link in the context menu](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advancedgrading_report_menu.png)
 
 
 The main reason for development was that the component report was hard to maintain because
