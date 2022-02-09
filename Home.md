@@ -6,7 +6,8 @@ https://github.com/pauln/moodle-report_componentgrades
 
 ![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advanced_grading_guide_report.png)
 
-The Rubric and Marking Guide reports can be reached from this menu
+The Rubric and Marking Guide reports can be reached from this menu depending on the 
+grading method in the assignment.
 
 ![Link in the context menu](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advancedgrading_report_menu.png)
 
