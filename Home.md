@@ -4,6 +4,8 @@ Covers similar ground to
 
 https://github.com/pauln/moodle-report_componentgrades
 
+![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advanced_grading_guide_report.png)
+
 The main reason for development was that the component report was hard to maintain because
 of its architecture. This report is designed to be easier to maintain and extend. It should be relatively easy
 to extend it to cope with different advanced grading methods.
@@ -30,7 +32,6 @@ The default is username, but it can also include
 
 ![Advanced Grading settings page](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advanced_grading_settings.png)
 
-![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/master/docs/images/advanced_grading_guide_report.png)
  
 ## Limitations
 It is not designed to deal with assignments with multiple submissions
