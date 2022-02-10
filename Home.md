@@ -26,7 +26,7 @@ It includes overall feedback in the summary section.
 Javascript sorting of all columns (using the datatables library https://github.com/DataTables/DataTables)
 
 ### Student identifiers 
-The identifiers in the right hand side columns are configurable through the site wide settings at 
+The identifiers in the left hand side columns are configurable through the site wide settings at 
 
 `/admin/settings.php?section=reportadvancedgrading. `
 
