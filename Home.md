@@ -1,5 +1,8 @@
 # Moodle advanced grading report
 
+Report on assignments that have been graded using the advanced grading methods, Rubric or Marking Guide.
+Shows a breakdown of the grades and comments.
+
 Covers similar ground to 
 
 https://github.com/pauln/moodle-report_componentgrades
