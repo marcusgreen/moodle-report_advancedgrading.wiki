@@ -19,11 +19,11 @@ table so no knowledge of the phpoffice API is required for development. It inclu
 
 
 ## Differences 
-It displays an html table in the browser with buttonss for Excel or CSV format download
+It displays an html table in the browser with buttons for Excel or CSV format download
 
 ## Features
 It includes overall feedback in the summary section.
-Javascript sorting of all columns
+Javascript sorting of all columns (using the datatables library https://github.com/DataTables/DataTables)
 
 ### Student identifiers 
 The identifiers in the right hand side columns are configurable through the site wide settings at 
