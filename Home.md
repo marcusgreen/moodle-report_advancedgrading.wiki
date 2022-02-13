@@ -1,5 +1,10 @@
 # Moodle advanced grading report
 
+The code is here 
+https://github.com/marcusgreen/moodle-report_advancedgrading
+
+And is not available from the Moodle plugins databases yet
+
 Report on assignments that have been graded using the advanced grading methods, Rubric or Marking Guide.
 Shows a breakdown of the grades and comments.
 
