@@ -63,7 +63,7 @@ There is now a selection of possible student identifiers that can be configured 
 ### Processing multiple attempts
 https://github.com/pauln/moodle-report_componentgrades/issues/7
 
-This report includes behat tests that go through the process of viewing the output from a first and second attempt (manually re-opened)
+This report includes behat tests that go through the process of viewing the output from a first and second attempt (manually re-opened) for marking guide
 The tests can be viewed here
 https://github.com/marcusgreen/moodle-report_advancedgrading/tree/main/tests/behat
 And should be understandable by non programmers.
