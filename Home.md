@@ -17,6 +17,9 @@ from this menu. The menu option shown will depend on the grading method of the a
 
 ![Link in the context menu](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/docs/images/advancedgrading_report_menu.png)
 
+If no marking has happened the report will display with no student details and a message saying
+"No marked submissions found"
+
 ![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/docs/images/advanced_grading_guide_report.png)
 
 
@@ -49,6 +52,32 @@ The default is username, but it can also include
 ![Advanced Grading settings page](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/docs/images/advanced_grading_settings.png)
 
  
-## Limitations
-It is not designed to deal with assignments with multiple submissions
+## Issues addressed
+This report addresses some issues reported in the component grades report.
 
+Settings for student id
+https://github.com/marcusgreen/moodle-report_componentgrades/pull/1
+There is now a selection of possible student identifiers that can be configured as shown in the screen shot earlier.
+
+Processing multiple attempts
+https://github.com/pauln/moodle-report_componentgrades/issues/7
+This report includes behat tests that go through the process of viewing the output from a first and second attempt (manually re-opened)
+The tests can be viewed here
+https://github.com/marcusgreen/moodle-report_advancedgrading/tree/main/tests/behat
+And should be understandable by non programmers.
+
+Showgroups results in mismatched headings
+https://github.com/pauln/moodle-report_componentgrades/issues/20
+
+Performance
+https://github.com/pauln/moodle-report_componentgrades/issues/19
+I do not have access to enough data to reproduce this type of testing but I suspect the CSV export may run much more quickly than the 
+Excel export
+
+Graded by is not correct
+https://github.com/pauln/moodle-report_componentgrades/issues/12
+I never reproduced this, but as this is an extensive re-write including the queries I hope the problem will no longer be present
+
+Export overall feedback
+https://github.com/pauln/moodle-report_componentgrades/issues/8
+Overall feedback is exported both in all formats, HTML display, Excel and CSV
