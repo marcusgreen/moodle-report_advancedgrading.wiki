@@ -74,13 +74,16 @@ https://github.com/pauln/moodle-report_componentgrades/issues/20
 
 ### Performance
 https://github.com/pauln/moodle-report_componentgrades/issues/19
+
 I do not have access to enough data to reproduce this type of testing but I suspect the CSV export may run much more quickly than the 
 Excel export
 
 ###  Graded by is not correct
 https://github.com/pauln/moodle-report_componentgrades/issues/12
+
 I never reproduced this, but as this is an extensive re-write including the queries I hope the problem will no longer be present
 
 ### Export overall feedback
 https://github.com/pauln/moodle-report_componentgrades/issues/8
+
 Overall feedback is exported both in all formats, HTML display, Excel and CSV
