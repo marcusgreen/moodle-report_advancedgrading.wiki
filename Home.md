@@ -57,27 +57,30 @@ This report addresses some issues reported in the component grades report.
 
 ### Settings for student id
 https://github.com/marcusgreen/moodle-report_componentgrades/pull/1
+
 There is now a selection of possible student identifiers that can be configured as shown in the screen shot earlier.
 
 ### Processing multiple attempts
 https://github.com/pauln/moodle-report_componentgrades/issues/7
+
 This report includes behat tests that go through the process of viewing the output from a first and second attempt (manually re-opened)
 The tests can be viewed here
 https://github.com/marcusgreen/moodle-report_advancedgrading/tree/main/tests/behat
 And should be understandable by non programmers.
 
-Showgroups results in mismatched headings
+### Showgroups results in mismatched headings
+
 https://github.com/pauln/moodle-report_componentgrades/issues/20
 
-Performance
+### Performance
 https://github.com/pauln/moodle-report_componentgrades/issues/19
 I do not have access to enough data to reproduce this type of testing but I suspect the CSV export may run much more quickly than the 
 Excel export
 
-Graded by is not correct
+###  Graded by is not correct
 https://github.com/pauln/moodle-report_componentgrades/issues/12
 I never reproduced this, but as this is an extensive re-write including the queries I hope the problem will no longer be present
 
-Export overall feedback
+### Export overall feedback
 https://github.com/pauln/moodle-report_componentgrades/issues/8
 Overall feedback is exported both in all formats, HTML display, Excel and CSV
