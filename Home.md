@@ -55,11 +55,11 @@ The default is username, but it can also include
 ## Issues addressed
 This report addresses some issues reported in the component grades report.
 
-Settings for student id
+### Settings for student id
 https://github.com/marcusgreen/moodle-report_componentgrades/pull/1
 There is now a selection of possible student identifiers that can be configured as shown in the screen shot earlier.
 
-Processing multiple attempts
+### Processing multiple attempts
 https://github.com/pauln/moodle-report_componentgrades/issues/7
 This report includes behat tests that go through the process of viewing the output from a first and second attempt (manually re-opened)
 The tests can be viewed here
