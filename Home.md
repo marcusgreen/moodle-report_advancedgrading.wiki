@@ -28,6 +28,7 @@ of its architecture. This report is designed to be easier to maintain and extend
 to extend it to cope with different advanced grading methods. The Excel and CSV export is directly from the html
 table so no knowledge of the phpoffice API is required for development. It includes phpunit and behat tests.
 
+![Excel Export](docs/images/advancedgrading_rubric_excel.png)
 
 ## Differences 
 It displays an html table in the browser with buttons for Excel or CSV format download
