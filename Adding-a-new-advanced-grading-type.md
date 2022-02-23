@@ -21,11 +21,12 @@ So after
 
 
 You would add
-
+```php
  case 'mygrademethod':
             $url = new moodle_url('/report/advancedgrading/mygrademethod.php', 
                 array('id' => $cm->course, 'modid' => $cm->id));
             $navigation->add(get_string('mygrademethod', 'report_mygrademethod'), 
                 $url, navigation_node::TYPE_SETTING, null,
                     'mygrademethod');
+```
 
