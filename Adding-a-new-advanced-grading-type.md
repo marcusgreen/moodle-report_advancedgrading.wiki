@@ -16,5 +16,6 @@ So after
             $navigation->add(get_string('rubricgrades', 'report_advancedgrading'), 
                 $url, navigation_node::TYPE_SETTING, null,
                     'rubricgrades');
+
 You would add
 
