@@ -22,9 +22,11 @@ If no marking has happened the report will display with no student details and a
 
 ![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/docs/images/advanced_grading_guide_report.png)
 
+## Reasons for its development
 
 The main reason for development was that the component report was hard to maintain because
-of its architecture. This report is designed to be easier to maintain and extend. It should be relatively easy
+of its architecture and it was not possible to create automated tests.
+This report is designed to be easier to maintain and extend. It should be relatively easy
 to extend it to cope with different advanced grading methods. The Excel and CSV export is directly from the html
 table so no knowledge of the phpoffice API is required for development. It includes phpunit and behat tests.
 
@@ -37,7 +39,7 @@ table so no knowledge of the phpoffice API is required for development. It inclu
 It displays an html table in the browser with buttons for Excel or CSV format download
 
 ## Features
-It includes overall feedback in the summary section.
+It includes overall feedback in the summary section
 Javascript sorting of all columns (using the datatables library https://github.com/DataTables/DataTables)
 
 ### Student identifiers 
@@ -59,11 +61,6 @@ The default is username, but it can also include
 ## Issues addressed
 This report addresses some issues reported in the component grades report.
 
-### Settings for student id
-https://github.com/marcusgreen/moodle-report_componentgrades/pull/1
-
-There is now a selection of possible student identifiers that can be configured as shown in the screen shot earlier.
-
 ### Processing multiple attempts
 https://github.com/pauln/moodle-report_componentgrades/issues/7
 
@@ -71,6 +68,11 @@ This report includes behat tests that go through the process of viewing the outp
 The tests can be viewed here
 https://github.com/marcusgreen/moodle-report_advancedgrading/tree/main/tests/behat
 And should be understandable by non programmers.
+
+### Settings for student id
+https://github.com/marcusgreen/moodle-report_componentgrades/pull/1
+
+There is now a selection of possible student identifiers that can be configured as shown in the screen shot earlier.
 
 ### Showgroups results in mismatched headings
 
