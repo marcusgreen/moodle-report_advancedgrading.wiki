@@ -11,7 +11,7 @@ View a brief video here
  <img src="https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/docs/images/youtube.png" alt="Watch the video" width="70" height="70" border="10" />
 </a>
 
-And is not available from the Moodle plugins databases yet
+It is not available from the Moodle plugins databases yet
 
 Report on assignments that have been graded using the advanced grading methods, Rubric or Marking Guide.
 Shows a breakdown of the grades and comments.
