@@ -30,3 +30,7 @@ You would add
                     'mygrademethod');
 ```
 
+Also add new strings to the language file here
+
+https://github.com/marcusgreen/moodle-report_advancedgrading/tree/main/lang/en
+
