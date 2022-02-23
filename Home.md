@@ -28,7 +28,7 @@ from this menu. The menu option shown will depend on the grading method of the a
 If no marking has happened the report will display with no student details and a message saying
 "No marked submissions found"
 
-![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/docs/images/advanced_grading_guide_report.png)
+![Screenshot of the report](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/docs/images/rubric_report.png)
 
 ## Reasons for its development
 
