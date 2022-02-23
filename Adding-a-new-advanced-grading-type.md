@@ -1,4 +1,4 @@
-Support support for a new advanced grading type can be done by refactoring the files relating to an existing one, e.g. 
+Support for a new advanced grading type can be done by refactoring the files relating to an existing one, e.g. 
 
 `rubric.php, classes\rubric.php and templates\rubric.mustache`
 
