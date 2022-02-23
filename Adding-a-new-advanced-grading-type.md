@@ -11,7 +11,8 @@ Which works out what the current grading method is and adds a line to the contex
 So after
 
 ```php  
-   case 'rubric':
+ break;   
+ case 'rubric':
             $url = new moodle_url('/report/advancedgrading/rubric.php', 
                 array('id' => $cm->course, 'modid' => $cm->id));
             $navigation->add(get_string('rubricgrades', 'report_advancedgrading'), 
