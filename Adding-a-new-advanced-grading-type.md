@@ -15,7 +15,7 @@ So after
                 array('id' => $cm->course, 'modid' => $cm->id));
             $navigation->add(get_string('rubricgrades', 'report_advancedgrading'), 
                 $url, navigation_node::TYPE_SETTING, null,
-                    'rubricgrades');
+                    'rubricgrades');```
 
 You would add
 
