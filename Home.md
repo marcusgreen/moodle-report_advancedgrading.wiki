@@ -20,7 +20,7 @@ Covers similar ground to
 
 https://github.com/pauln/moodle-report_componentgrades
 
-The Rubric and Marking Guide reports can be reached from the course page by clicking on an assignment and selecting 
+The Rubric and Marking Guide breakdown reports can be reached from the course page by clicking on an assignment and selecting 
 from this menu. The menu option shown will depend on the grading method of the assignment.
 
 ![Link in the context menu](https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/docs/images/advancedgrading_report_menu.png)
