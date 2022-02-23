@@ -11,7 +11,7 @@ Which works out what the current grading method is and adds a line to the contex
 So after
 
 ```php  
- break;   
+  
  case 'rubric':
             $url = new moodle_url('/report/advancedgrading/rubric.php', 
                 array('id' => $cm->course, 'modid' => $cm->id));
@@ -23,6 +23,7 @@ So after
 
 You would add
 ```php
+ break;  
  case 'mygrademethod':
             $url = new moodle_url('/report/advancedgrading/mygrademethod.php', 
                 array('id' => $cm->course, 'modid' => $cm->id));
