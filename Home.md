@@ -3,7 +3,9 @@
 The code is here 
 https://github.com/marcusgreen/moodle-report_advancedgrading
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9HP_8RYM-9A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<a href="https://www.youtube.com/embed/9HP_8RYM-9A" title="YouTube video player" target="_blank">
+ <img src="https://www.examulator.com/er/icons/assign.svg" alt="Watch the video" width="240" height="180" border="10" />
+</a>
 
 And is not available from the Moodle plugins databases yet
 
