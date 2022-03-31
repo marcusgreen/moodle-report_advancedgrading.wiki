@@ -5,13 +5,14 @@ View a brief video here
 The code is here 
 https://github.com/marcusgreen/moodle-report_advancedgrading
 
+It is also available directly from the moodle.org plugins database
+https://moodle.org/plugins/report_advancedgrading
+
 View a brief video here
 
 <a href="https://www.youtube.com/watch?v=9HP_8RYM-9A" title="YouTube video player" target="_blank">
  <img src="https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/docs/images/youtube.png" alt="Watch the video" width="70" height="70" border="10" />
 </a>
-
-It is not available from the Moodle plugins databases yet
 
 Report on assignments that have been graded using the advanced grading methods, Rubric or Marking Guide.
 Shows a breakdown of the grades and comments.
