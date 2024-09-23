@@ -9,7 +9,7 @@ https://github.com/marcusgreen/moodle-report_advancedgrading/blob/main/lib.php#L
 
 It includes a switch case block like this
 
-```
+````
 case 'rubric':
 $url = new moodle_url('/report/advancedgrading/rubric.php', array('id' => $cm->course, 'modid' => $cm->id));
 $navigation->add(get_string('rubricgrades', 'report_advancedgrading'), $url, navigation_node::TYPE_SETTING, null,
@@ -21,7 +21,7 @@ $navigation->add(get_string('rubricgrades', 'report_advancedgrading'), $url, nav
         'rubrefgrades');
 break;
             
-```
+````
             etc etc
 
 
